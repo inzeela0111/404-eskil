@@ -1,0 +1,1213 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 120vh;
+    width: 100vw;
+    /* border: 4px solid red; */
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+}
+header{
+    font-family: sans-serif;
+    height: 12%;
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logo img{
+    height: 70%;
+    width: 100px ;
+    /* border: 1px solid blue; */
+    margin-left: 35px;
+    margin-top:15px;
+}
+#contact a{
+    color: rgb(146, 144, 144);
+    margin-right:40px;
+    cursor: pointer;
+}
+#contact a:hover{
+    color: black;
+}
+#info{
+    height: fit-content;
+    width:420px;
+    /* border: 2px solid red; */
+    font-family: helvetica;
+    text-align: center;
+    position: absolute;
+    left: 36%;
+}
+h1{
+    font-weight: 700;
+    color: #333333;
+    font-size: 32px;
+}
+p{
+ color: gray;
+ margin-top: 15px;
+ line-height: 25px;
+}
+
+#main{
+    height: 410px;
+    width: 684px;
+    /* border: 3px solid black; */
+    position:relative;
+    left: 334px;
+    top: 110px;
+}
+#main h1{
+    display: none;
+    font-size: 410px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(182, 182, 182, 0.493);
+}
+#main img:hover{
+    transform: scale(1.4);
+    box-shadow: 3px 3px 6px 1px gray;
+}
+
+/* FOUR ONE---------------------------------------------------------------- */
+
+#one1 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    transition: scale 5s ease;
+}
+#one2 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 28%;
+    left: 16%;
+    transition: scale 5s ease;
+}
+#one3 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 36%;
+    left:12%;
+    transition: scale 5s ease;
+}
+#one4 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 43.7%;
+    left:8.5%;
+    transition: scale 5s ease;
+}
+#one5 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 51%;
+    left:5.5%;
+    transition: scale 5s ease;
+}
+#one6 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:59%;
+    left:2%;
+    transition: scale 5s ease;
+}
+#one7 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:68%;
+    left:0%;
+    transition: scale 5s ease;
+}
+#one8 img{
+    height: 35px;
+    width: 42px;
+    border-radius: 5px;
+    position: absolute;
+    top:68%;
+    left:7%;
+    transition: scale 5s ease;
+}
+#one9 img{
+    height: 35px;
+    width: 43px;
+    border-radius: 5px;
+    position: absolute;
+    top:68%;
+    left:13.5%;
+    transition: scale 5s ease;
+}
+#one10 img{
+    height: 35px;
+    width: 40px;
+    border-radius: 5px;
+    position: absolute;
+    top:30%;
+    left:21%;
+    transition: scale 5s ease;
+}
+#one11 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:39%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one12 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:48%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one13 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:57%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one14 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:66%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one15 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:75%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one16 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:84%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one17 img{
+    height: 35px;
+    width: 40px;
+    border-radius: 5px;
+    position: absolute;
+    top:68%;
+    left:27%;
+    transition: scale 5s ease;
+}
+
+/* ZERO-------------------------------------------------------------------------- */
+
+#zero1 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 20%;
+    left: 46.9%;
+    transition: scale 5s ease;
+}
+#zero2 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 25%;
+    left: 40.5%;
+    transition: scale 5s ease;
+}
+#zero3 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 33%;
+    left: 37.5%;
+    transition: scale 5s ease;
+}
+#zero4 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 41%;
+    left: 36.5%;
+    transition: scale 2s ease;
+}
+#zero5 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 50%;
+    left: 36%;
+    transition: scale 1s ease;
+}
+#zero6 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 59%;
+    left: 36%;
+    transition: scale 1s ease;
+}
+#zero7 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 67%;
+    left: 36.7%;
+    transition: scale 1s ease;
+}
+#zero8 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 76%;
+    left: 38%;
+    transition: scale 1s ease;
+}
+#zero9 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 84%;
+    left: 40.7%;
+    transition: scale 1s ease;
+}
+#zero10 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 85.9%;
+    left: 47%;
+    transition: scale 1s ease;
+}
+#zero11 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 83.9%;
+    left: 53%;
+    transition: scale 1s ease;
+}
+#zero12 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 75.9%;
+    left: 56%;
+    transition: scale 1s ease;
+}
+#zero13 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:67.8%;
+    left: 58%;
+    transition: scale 1s ease;
+}
+#zero14 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:60%;
+    left: 58.5%;
+    transition: scale 1s ease;
+}
+#zero15 img{
+    height: 38px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:50.4%;
+    left: 58.5%;
+    transition: scale 1s ease;
+}
+#zero16 img{
+    height: 37px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:41.7%;
+    left:57.9%;
+    transition: scale 1s ease;
+}
+#zero17 img{
+    height: 39px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:33%;
+    left:57%;
+    transition: scale 1s ease;
+}
+#zero18 img{
+    height: 35px;
+    width: 47px;
+    border-radius: 5px;
+    position: absolute;
+    top:25%;
+    left: 53.3%;
+    transition: scale 1s ease;
+}
+
+/* FOUR-END-------------------------------------------------------------------- */
+
+#four1 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 20%;
+    right: 6%;
+    transition: scale 5s ease;
+}
+#four2 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 28%;
+    right:10%;
+    transition: scale 5s ease;
+}
+#four3 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:36%;
+    right:14%;
+    transition: scale 5s ease;
+}
+#four4 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:44%;
+    right:17.6%;
+    transition: scale 5s ease;
+}
+#four5 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:52%;
+    right:21%;
+    transition: scale 5s ease;
+}
+#four6 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:60%;
+    right:24%;
+    transition: scale 5s ease;
+}
+#four7 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:68.8%;
+    right:26%;
+    transition: scale 5s ease;
+}
+#four8 img{
+    height: 35px;
+    width: 40px;
+    border-radius: 5px;
+    position: absolute;
+    top: 68.8%;
+    right:20%;
+    transition: scale 5s ease;
+}
+#four9 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top: 68.8%;
+    right:13%;
+    transition: scale 5s ease;
+}
+#four10 img{
+    height: 39px;
+    width: 40px;
+    border-radius: 5px;
+    position: absolute;
+    top: 29.7%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four11 img{
+    height: 37px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:39.7%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four12 img{
+    height: 37px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:49%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four13 img{
+    height: 38px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:58.7%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four14 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:68.3%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four15 img{
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:77%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four16 img{
+    height: 30px;
+    width: 45px;
+    border-radius: 5px;
+    position: absolute;
+    top:86%;
+    right:6%;
+    transition: scale 5s ease;
+}
+#four17 img{
+    height: 35px;
+    width: 40px;
+    border-radius: 5px;
+    position: absolute;
+    top:68.8%;
+    right:0%;
+    transition: scale 5s ease;
+}
+
+
+#color{
+    /* border: 4px solid red; */
+    position: absolute;
+    bottom: 10%;
+    left: 37%;
+}
+#search{
+    height: 30px;
+    width: 280px;
+    border-radius: 30px;
+    /* border: 1px solid black; */
+    background-color: rgb(245, 237, 237);
+    position:absolute;
+    bottom: 3%;
+    left: 40%;
+    i{
+      position: absolute;
+      left: 5px;
+      top: 7px;
+      color: gray;
+    }
+}
+#search:hover{
+    background-color:rgb(223, 217, 217) ;
+}
+input:hover{
+    background-color:rgb(223, 217, 217) ;
+}
+input:focus{
+    outline: none;
+}
+input{
+    height: 100%;
+    width: 90%;
+    color: gray;
+    background-color:rgb(245, 237, 237);
+    border-radius: 0px 20px 20px 0px;
+    position: absolute;
+    left: 27.6px;
+    border: none;
+}
+
+
+
+
+/* RESPONSIVE----------------------------------------------------------------------- */
+
+@media screen and (max-width:428px) {
+
+
+    body{
+    height: 100vh;
+    width: 100%;
+    /* border: 4px solid red; */
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+}
+header{
+    font-family: sans-serif;
+    height: 12%;
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logo img{
+    height: 70%;
+    width: 70px ;
+    /* border: 1px solid blue; */
+    margin-left: 15px;
+    margin-top:7px;
+}
+#contact a{
+    color: rgb(146, 144, 144);
+    margin-right:20px;
+    cursor: pointer;
+}
+#contact a:hover{
+    color: black;
+}
+#info{
+    height: fit-content;
+    width:100%;
+    font-family: helvetica;
+    text-align: center;
+    position: absolute;
+    left:0%;
+    top: 15%;
+}
+h1{
+    font-weight: 700;
+    color: #333333;
+    /* margin-left: 35%;
+     margin-top: 20px; */ 
+    font-size: 25px;
+}
+p{
+ color: gray;
+ margin-top: 15px;
+ line-height: 25px;
+}
+
+#main{
+    height: 410px;
+    width: 100%;
+    /* border: 3px solid black; */
+    position:relative;
+    left: 0px;
+    top: 170px;
+}
+#main h1{
+    /* display:block; */
+    height: 70%;
+    font-size: 225px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(182, 182, 182, 0.493);
+}
+#main img:hover{
+    transform: scale(1.4);
+    box-shadow: 3px 3px 6px 1px gray;
+}
+
+/* FOUR ONE---------------------------------------------------------------- */
+
+#one1 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 10%;
+    left: 20%;
+    transition: scale 5s ease;
+}
+#one2 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 14%;
+    left: 16%;
+    transition: scale 5s ease;
+}
+#one3 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:18%;
+    left:12%;
+    transition: scale 5s ease;
+}
+#one4 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:23%;
+    left:9%;
+    transition: scale 5s ease;
+}
+#one5 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 28%;
+    left:5.5%;
+    transition: scale 5s ease;
+}
+#one6 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:32%;
+    left:2.7%;
+    transition: scale 5s ease;
+}
+#one7 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    left:1%;
+    transition: scale 5s ease;
+}
+#one8 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    left:7.5%;
+    transition: scale 5s ease;
+}
+#one9 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    left:13.5%;
+    transition: scale 5s ease;
+}
+#one10 img{
+    height: 22px;
+    width: 20px;
+    border-radius: 3px;
+    position: absolute;
+    top:15.5%;
+    left:21%;
+    transition: scale 5s ease;
+}
+#one11 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:20.8%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one12 img{
+    height: 21px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:25.7%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one13 img{
+    height: 22px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:31%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one14 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:36.5%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one15 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:41.2%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one16 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:46%;
+    left:20%;
+    transition: scale 5s ease;
+}
+#one17 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    left:26%;
+    transition: scale 5s ease;
+}
+
+/* ZERO-------------------------------------------------------------------------- */
+
+#zero1 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 11%;
+    left: 45%;
+    transition: scale 5s ease;
+}
+#zero2 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 13%;
+    left: 40.5%;
+    transition: scale 5s ease;
+}
+#zero3 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 17.6%;
+    left:37%;
+    transition: scale 5s ease;
+}
+#zero4 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 22%;
+    left: 36%;
+    transition: scale 2s ease;
+}
+#zero5 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 27%;
+    left: 35%;
+    transition: scale 1s ease;
+}
+#zero6 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 32%;
+    left: 35.3%;
+    transition: scale 1s ease;
+}
+#zero7 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    left: 36%;
+    transition: scale 1s ease;
+}
+#zero8 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:42%;
+    left: 38%;
+    transition: scale 1s ease;
+}
+#zero9 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 45%;
+    left: 40.7%;
+    transition: scale 1s ease;
+}
+#zero10 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 47%;
+    left: 47%;
+    transition: scale 1s ease;
+}
+#zero11 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 45%;
+    left: 52.5%;
+    transition: scale 1s ease;
+}
+#zero12 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:41%;
+    left: 55%;
+    transition: scale 1s ease;
+}
+#zero13 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:36%;
+    left: 56.4%;
+    transition: scale 1s ease;
+}
+#zero14 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:31%;
+    left: 57%;
+    transition: scale 1s ease;
+}
+#zero15 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:26%;
+    left: 57%;
+    transition: scale 1s ease;
+}
+#zero16 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:21%;
+    left:56%;
+    transition: scale 1s ease;
+}
+#zero17 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:17%;
+    left:55%;
+    transition: scale 1s ease;
+}
+#zero18 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:13%;
+    left: 51.5%;
+    transition: scale 1s ease;
+}
+
+/* FOUR-END-------------------------------------------------------------------- */
+
+#four1 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:10%;
+    right: 7%;
+    transition: scale 5s ease;
+}
+#four2 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 14%;
+    right:10%;
+    transition: scale 5s ease;
+}
+#four3 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:18%;
+    right:14%;
+    transition: scale 5s ease;
+}
+#four4 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:22.5%;
+    right:17%;
+    transition: scale 5s ease;
+}
+#four5 img{
+    height: 21px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:27%;
+    right:21.4%;
+    transition: scale 5s ease;
+}
+#four6 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:32%;
+    right:24%;
+    transition: scale 5s ease;
+}
+#four7 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    right:26%;
+    transition: scale 5s ease;
+}
+#four8 img{
+    height: 20px;
+    width: 26px;
+    border-radius: 3px;
+    position: absolute;
+    top: 37.5%;
+    right:19.6%;
+    transition: scale 5s ease;
+}
+#four9 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top: 37%;
+    right:13%;
+    transition: scale 5s ease;
+}
+#four10 img{
+    height: 23px;
+    width: 20px;
+    border-radius: 3px;
+    position: absolute;
+    top: 15.3%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four11 img{
+    height: 23px;
+    width: 23px;
+    border-radius: 3px;
+    position: absolute;
+    top:21%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four12 img{
+    height: 22px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:26.6%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four13 img{
+    height: 22px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:32%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four14 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four15 img{
+    height: 22px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:41%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four16 img{
+    height: 20px;
+    width: 25px;
+    border-radius: 3px;
+    position: absolute;
+    top:46%;
+    right:7%;
+    transition: scale 5s ease;
+}
+#four17 img{
+    height: 20px;
+    width: 23px;
+    border-radius: 3px;
+    position: absolute;
+    top:37%;
+    right:1%;
+    transition: scale 5s ease;
+}
+
+/* -------------------------------------------------------------------------------------- */
+
+#color{
+    /* border: 4px solid red; */
+    position: absolute;
+    bottom:13%;
+    left: 30%;
+    /* top: 100%; */
+    img{
+        width: 60%;
+    }
+}
+#search{
+    height: 30px;
+    width: 280px;
+    border-radius: 30px;
+    /* border: 1px solid black; */
+    background-color: rgb(245, 237, 237);
+    position:absolute;
+    bottom: 7%;
+    left:15%;
+    i{
+      position: absolute;
+      left: 5px;
+      top: 7px;
+      color: gray;
+    }
+}
+#search:hover{
+    background-color:rgb(223, 217, 217) ;
+}
+input:hover{
+    background-color:rgb(223, 217, 217) ;
+}
+input:focus{
+    outline: none;
+}
+input{
+    height: 100%;
+    width: 90%;
+    color: gray;
+    background-color:rgb(245, 237, 237);
+    border-radius: 0px 20px 20px 0px;
+    position: absolute;
+    left: 27.6px;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+}
